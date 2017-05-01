@@ -13,6 +13,7 @@ I would like to consider merging:
 Mine has:
 - a friendly run.sh
 - been modified to use http://macvendors.co/api/ since https://www.macvendorlookup.com/api/v2/ api has been down.
+- prints messages to console
 
 However, I could not get html response codes to work, so i gutted that and therefore it's not really up to par.
 
